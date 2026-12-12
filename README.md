@@ -55,7 +55,7 @@ Therefore, this list will be actively updated—both adding standout new skills 
 
 ## Research
 
-- [tiptreesystems/lacuna-research-mcp](https://github.com/tiptreesystems/lacuna-research-mcp) — MCP server for Lacuna, an open ML research knowledge graph. Lets agents query peer-reviewed papers, authors, venues, research directions, and testable hypotheses before running experiments.
+- [tiptreesystems/lacuna-research-mcp](https://github.com/tiptreesystems/lacuna-research-mcp) — Skills for using the Lacuna research map through MCP, letting agents query peer-reviewed ML papers, authors, venues, research directions, and testable hypotheses before running experiments.
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — End-to-end academic research workflow skills covering literature review, Socratic paper planning, drafting, reviewing, and revision.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram-design skill that replaces generic Mermaid output with clean, self-contained HTML + SVG diagrams using strict typography, hairline borders, and flat styling.
 - [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers) — Publication-ready scientific figure templates and agent skill (built on `matplotlib`) for clean bars, trends, scatter plots, heatmaps, and multi-panel conference/journal layouts.
